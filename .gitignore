@@ -1,0 +1,9 @@
+.env
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+.terraform/
+node_modules/
+target/
+.idea/
