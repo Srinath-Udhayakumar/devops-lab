@@ -16,3 +16,9 @@
 ## Next
 - Batch 2: CI/CD, IaC, AWS
 - First app: Spring Boot /users API with PostgreSQL in Docker
+
+## 2026-12-06 (evening)
+- PostgreSQL 17 in Docker Compose, localhost-only, password in gitignored .env
+- Spring Boot /users API (create, list, get) backed by PostgreSQL
+- /actuator/health UP with liveness and readiness probes
+- Verified end to end with curl and psql
